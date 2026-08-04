@@ -1,0 +1,379 @@
+/* ============================================================
+   校园失物招领系统 - Apple 风格主题
+   灵感来源：Apple (中国大陆) 官方网站设计语言
+   ============================================================ */
+
+:root {
+    /* Apple 风格主色调 */
+    --primary-500: #0071E3;
+    --primary-400: #2997FF;
+    --primary-600: #0058B0;
+    --primary-light: #F5F5F7;
+    --secondary: #1D1D1F;
+
+    /* 中性色 - Apple 灰度体系 */
+    --neutral-900: #1D1D1F;
+    --neutral-700: #424245;
+    --neutral-500: #6E6E73;
+    --neutral-300: #D2D2D7;
+    --neutral-100: #F5F5F7;
+
+    /* 语义色 */
+    --success: #34C759;
+    --warning: #FF9F0A;
+    --danger: #FF3B30;
+    --info: #5AC8FA;
+
+    /* 信用等级色 */
+    --credit-normal: #6E6E73;
+    --credit-good: #0071E3;
+    --credit-excellent: #34C759;
+    --credit-outstanding: #AF52DE;
+
+    /* 背景与文字 */
+    --bg-page: #F5F5F7;
+    --bg-card: #FFFFFF;
+    --text-title: #1D1D1F;
+    --text-body: #1D1D1F;
+    --text-secondary: #6E6E73;
+    --border-light: #D2D2D7;
+    --border-base: #D2D2D7;
+
+    /* 兼容旧变量 */
+    --primary-blue: #0071E3;
+    --primary-blue-light: #F5F5F7;
+    --primary-blue-hover: #2997FF;
+    --warm-orange: #FF9F0A;
+    --lost-red: #FF3B30;
+    --found-green: #34C759;
+
+    /* Apple 特有变量 */
+    --apple-blur-bg: rgba(255, 255, 255, 0.72);
+    --apple-card-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    --apple-card-shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.12);
+    --apple-radius: 18px;
+    --apple-radius-sm: 12px;
+    --apple-transition: 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+/* Element Plus 主题覆盖 - Apple 风格 */
+:root {
+    --el-color-primary: #0071E3;
+    --el-color-primary-light-3: #2997FF;
+    --el-color-primary-light-5: #5AC8FA;
+    --el-color-primary-light-7: #A8D8FF;
+    --el-color-primary-light-8: #D1ECFF;
+    --el-color-primary-light-9: #F0F8FF;
+    --el-color-primary-dark-2: #0058B0;
+
+    --el-color-success: #34C759;
+    --el-color-success-light-3: #4CD964;
+    --el-color-success-light-5: #7AE28C;
+    --el-color-success-light-7: #A8EBB4;
+    --el-color-success-light-8: #C6F3CE;
+    --el-color-success-light-9: #E8FAE8;
+
+    --el-color-danger: #FF3B30;
+    --el-color-danger-light-3: #FF6259;
+    --el-color-danger-light-5: #FF8983;
+    --el-color-danger-light-7: #FFB1AC;
+    --el-color-danger-light-8: #FFD1CE;
+    --el-color-danger-light-9: #FFF0EF;
+
+    --el-color-warning: #FF9F0A;
+    --el-color-warning-light-3: #FFB340;
+    --el-color-warning-light-5: #FFC766;
+    --el-color-warning-light-7: #FFDB99;
+    --el-color-warning-light-8: #FFEABD;
+    --el-color-warning-light-9: #FFF7E6;
+
+    --el-color-info: #8E8E93;
+
+    --el-bg-color-page: #F5F5F7;
+    --el-text-color-primary: #1D1D1F;
+    --el-text-color-regular: #1D1D1F;
+    --el-text-color-secondary: #6E6E73;
+    --el-text-color-placeholder: #AEAEB2;
+    --el-border-color: #D2D2D7;
+    --el-border-color-light: #E5E5EA;
+    --el-border-radius-base: 12px;
+    --el-border-radius-small: 8px;
+
+    --el-font-size-base: 15px;
+}
+
+
+/* 全局基础样式 - Apple 风格 */
+body {
+    background-color: var(--bg-page);
+    color: var(--text-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Apple 风格按钮覆盖 */
+.el-button--primary {
+    background-color: var(--primary-500);
+    border-color: var(--primary-500);
+    border-radius: 980px;
+    padding: 8px 22px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    transition: all var(--apple-transition);
+}
+
+.el-button--primary:hover,
+.el-button--primary:focus {
+    background-color: var(--primary-400);
+    border-color: var(--primary-400);
+    transform: scale(1.02);
+}
+
+.el-button--default {
+    border-radius: 980px;
+    border-color: var(--border-light);
+    transition: all var(--apple-transition);
+}
+
+.el-button--default:hover {
+    border-color: var(--primary-500);
+    color: var(--primary-500);
+}
+
+/* Apple 风格卡片覆盖 */
+.el-card {
+    border-radius: var(--apple-radius) !important;
+    border: none !important;
+    box-shadow: var(--apple-card-shadow) !important;
+    transition: all var(--apple-transition);
+    overflow: hidden;
+}
+
+.el-card:hover {
+    box-shadow: var(--apple-card-shadow-hover) !important;
+}
+
+/* Apple 风格输入框 */
+.el-input__wrapper {
+    border-radius: var(--apple-radius-sm) !important;
+    box-shadow: 0 0 0 1px #D2D2D7 inset !important;
+    transition: all var(--apple-transition);
+}
+
+.el-input__wrapper:hover {
+    box-shadow: 0 0 0 1px #AEAEB2 inset !important;
+}
+
+.el-input__wrapper.is-focus {
+    box-shadow: 0 0 0 2px var(--primary-500) inset !important;
+}
+
+/* Apple 风格标签 */
+.el-tag {
+    border-radius: 980px;
+    border: none;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+}
+
+/* Apple 风格分页 */
+.el-pagination {
+    --el-pagination-button-width: 36px;
+    --el-pagination-button-height: 36px;
+}
+
+.el-pagination .btn-prev,
+.el-pagination .btn-next,
+.el-pagination .el-pager li {
+    border-radius: 50% !important;
+    font-weight: 400;
+}
+
+/* Apple 风格对话框 */
+.el-dialog {
+    border-radius: var(--apple-radius) !important;
+}
+
+/* Apple 风格选择器 */
+.el-select .el-input__wrapper {
+    border-radius: var(--apple-radius-sm) !important;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.25);
+}
+
+/* ============================================================
+   深色主题 - Dark Mode
+   ============================================================ */
+
+[data-theme="dark"] {
+    /* 深色模式主色调 */
+    --primary-500: #0A84FF;
+    --primary-400: #409CFF;
+    --primary-600: #005BB5;
+    --primary-light: #1C1C1E;
+    --secondary: #F5F5F7;
+
+    /* 深色模式中性色 */
+    --neutral-900: #F5F5F7;
+    --neutral-700: #EBEBF5;
+    --neutral-500: #AEAEB2;
+    --neutral-300: #48484A;
+    --neutral-100: #1C1C1E;
+
+    /* 深色模式背景与文字 */
+    --bg-page: #000000;
+    --bg-card: #1C1C1E;
+    --text-title: #F5F5F7;
+    --text-body: #EBEBF5;
+    --text-secondary: #AEAEB2;
+    --border-light: #38383A;
+    --border-base: #48484A;
+
+    /* 深色模式兼容变量 */
+    --primary-blue: #0A84FF;
+    --primary-blue-light: #1C1C1E;
+    --primary-blue-hover: #409CFF;
+
+    /* Apple 深色模式特有 */
+    --apple-blur-bg: rgba(28, 28, 30, 0.72);
+    --apple-card-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+    --apple-card-shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+[data-theme="dark"] body {
+    background-color: var(--bg-page);
+    color: var(--text-body);
+}
+
+[data-theme="dark"] .el-card {
+    background-color: var(--bg-card);
+    border-color: var(--border-light) !important;
+}
+
+[data-theme="dark"] .el-table {
+    background-color: var(--bg-card);
+    color: var(--text-body);
+}
+
+[data-theme="dark"] .el-table th.el-table__cell {
+    background-color: var(--neutral-100);
+    color: var(--text-title);
+}
+
+[data-theme="dark"] .el-table tr {
+    background-color: var(--bg-card);
+}
+
+[data-theme="dark"] .el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell {
+    background: var(--neutral-100);
+}
+
+[data-theme="dark"] .el-input__wrapper {
+    background-color: var(--neutral-100) !important;
+    box-shadow: 0 0 0 1px var(--border-light) inset !important;
+}
+
+[data-theme="dark"] .el-input__inner {
+    color: var(--text-body);
+}
+
+[data-theme="dark"] .el-input__inner::placeholder {
+    color: var(--neutral-500);
+}
+
+[data-theme="dark"] .el-textarea__inner {
+    background-color: var(--neutral-100);
+    color: var(--text-body);
+    border-color: var(--border-light);
+}
+
+[data-theme="dark"] .el-select__wrapper {
+    background-color: var(--neutral-100) !important;
+    box-shadow: 0 0 0 1px var(--border-light) inset !important;
+}
+
+[data-theme="dark"] .el-dialog {
+    background-color: var(--bg-card);
+}
+
+[data-theme="dark"] .el-dialog__title {
+    color: var(--text-title);
+}
+
+[data-theme="dark"] .el-menu {
+    background-color: var(--bg-card);
+    border-color: var(--border-light);
+}
+
+[data-theme="dark"] .el-menu-item {
+    color: var(--text-body);
+}
+
+[data-theme="dark"] .el-menu-item:hover {
+    background-color: var(--neutral-100);
+}
+
+[data-theme="dark"] .el-tabs__item {
+    color: var(--text-secondary);
+}
+
+[data-theme="dark"] .el-tabs__item.is-active {
+    color: var(--primary-500);
+}
+
+[data-theme="dark"] .el-pagination {
+    color: var(--text-body);
+}
+
+[data-theme="dark"] .el-pagination button,
+[data-theme="dark"] .el-pagination .el-pager li {
+    background-color: var(--bg-card);
+    color: var(--text-body);
+}
+
+[data-theme="dark"] .el-empty__description {
+    color: var(--text-secondary);
+}
+
+[data-theme="dark"] .el-tabs__nav-wrap::after {
+    background-color: var(--border-light);
+}
+
+[data-theme="dark"] .el-descriptions__label {
+    background-color: var(--neutral-100);
+    color: var(--text-secondary);
+}
+
+[data-theme="dark"] .el-descriptions__cell {
+    border-color: var(--border-light);
+}
+
+[data-theme="dark"] .el-descriptions__content {
+    background-color: var(--bg-card);
+    color: var(--text-body);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.25);
+}

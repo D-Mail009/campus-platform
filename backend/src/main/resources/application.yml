@@ -1,0 +1,96 @@
+server:
+  port: 8081
+  tomcat:
+    uri-encoding: UTF-8
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/campus_lost_found_v2?useUnicode=true&characterEncoding=UTF-8&connectionCollation=utf8mb4_unicode_ci&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true&autoReconnect=true&failOverReadOnly=false&maxReconnects=10&initialTimeout=30
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      # 连接池名称
+      pool-name: CampusLostFoundHikariPool
+      # 最小空闲连接数
+      minimum-idle: 5
+      # 最大连接数
+      maximum-pool-size: 20
+      # 连接超时时间（毫秒）
+      connection-timeout: 30000
+      # 连接最大生命周期
+      max-lifetime: 1800000
+      # 空闲连接超时时间
+      idle-timeout: 600000
+      # 连接测试语句
+      connection-test-query: SELECT 1
+      # 连接初始化SQL
+      connection-init-sql: SET NAMES utf8mb4 COLLATE utf8mb4_unicode_ci
+      # 验证超时时间
+      validation-timeout: 5000
+      # 是否自动提交
+      auto-commit: true
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 10MB
+      max-request-size: 50MB
+    encoding:
+      enabled: true
+      charset: UTF-8
+      force: true
+  sql:
+    init:
+      encoding: UTF-8
+  # Redis缓存配置（暂时禁用，如需启用请安装Redis并取消注释）
+#  data:
+#    redis:
+#      host: localhost
+#      port: 6379
+#      # 如果Redis有密码，取消下面这行注释
+#      # password: yourPassword
+#      database: 0
+#      timeout: 3000
+#      lettuce:
+#        pool:
+#          max-active: 100
+#          max-idle: 50
+#          min-idle: 10
+#          max-wait: 3000
+
+mybatis-plus:
+  mapper-locations: classpath:mapper/**/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+app:
+  open-browser-on-start: false  # 启动时自动打开浏览器，设为 false 可禁用
+  db:
+    charset-auto-fix: true
+  jwt:
+    secret: campusLostFoundSecretKeyForJwtTokenGenerationMustBeLongEnough2024
+    expiration: 86400000  # 24 hours in milliseconds
+  file:
+    upload-dir: ./uploads
+    allowed-types: image/jpeg,image/png,image/gif,image/webp
+    max-images-per-post: 9
+  credit:
+    default-score: 100
+    low-threshold: 40
+    daily-post-limit-low-credit: 1
+  baidu:
+    ai:
+      app-id: TG68V2egp83CelZZC5teuXAZ
+      api-key: TG68V2egp83CelZZC5teuXAZ
+      secret-key: H1Uk5ZIHcwPtGQR8kBwtshx4Gke5TCPf
+  amap:
+    api-key: 4e2826d73fc0d9557ca4718d9f9d2f6d
+    geo-code-url: https://restapi.amap.com/v3/geocode/geo
+    reverse-geo-code-url: https://restapi.amap.com/v3/geocode/regeo

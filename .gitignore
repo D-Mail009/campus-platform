@@ -1,0 +1,45 @@
+﻿# === Java / Maven ===
+target/
+*.class
+*.jar
+*.war
+*.jqwik-database
+
+# === Node ===
+node_modules/
+frontend/dist/
+
+# === IDE ===
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# === OS ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# === Runtime logs ===
+*.log
+*.tmp
+*.pid
+*.out
+*.err
+frontend/*.log
+backend/*.log
+backend/tmp.*
+
+# === Runtime data ===
+uploads/
+testphoto/
+
+# === Personal SQL ===
+backend/update_admin_password*.sql
+
+# === Env ===
+backend/src/main/resources/application-local.yml
+backend/src/main/resources/application-dev.yml
+.env.local

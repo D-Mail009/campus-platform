@@ -1,0 +1,1 @@
+import{C as e}from"./index-6150c2b2.js";function r(t){return e({url:"/recognition/analyze",method:"post",data:t})}function o(t,a=10){return e({url:"/recognition/match",method:"get",params:{postId:t,limit:a}})}export{r as a,o as f};

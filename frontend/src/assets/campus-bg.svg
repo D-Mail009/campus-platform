@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2F6BFF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#6DA9FF" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="buildGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2F6BFF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#2F6BFF" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="1440" height="900" fill="url(#skyGrad)"/>
+  <!-- Ground -->
+  <rect y="680" width="1440" height="220" fill="#19A97B" opacity="0.1"/>
+  <!-- Building 1 - Library -->
+  <rect x="100" y="350" width="200" height="330" rx="4" fill="url(#buildGrad)"/>
+  <rect x="120" y="370" width="40" height="50" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="180" y="370" width="40" height="50" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="240" y="370" width="40" height="50" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="120" y="440" width="40" height="50" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="180" y="440" width="40" height="50" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="240" y="440" width="40" height="50" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="120" y="510" width="40" height="50" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="180" y="510" width="40" height="50" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="240" y="510" width="40" height="50" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <!-- Building 1 roof -->
+  <polygon points="90,350 200,280 310,350" fill="#2F6BFF" opacity="0.18"/>
+  <!-- Building 2 - Tall tower -->
+  <rect x="400" y="250" width="120" height="430" rx="4" fill="url(#buildGrad)"/>
+  <rect x="420" y="280" width="30" height="40" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="470" y="280" width="30" height="40" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="420" y="340" width="30" height="40" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="470" y="340" width="30" height="40" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="420" y="400" width="30" height="40" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="470" y="400" width="30" height="40" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <!-- Clock on tower -->
+  <circle cx="460" cy="230" r="25" fill="#2F6BFF" opacity="0.2"/>
+  <circle cx="460" cy="230" r="20" fill="white" opacity="0.3"/>
+  <!-- Building 3 - Wide hall -->
+  <rect x="620" y="420" width="280" height="260" rx="4" fill="url(#buildGrad)"/>
+  <rect x="650" y="450" width="50" height="60" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="720" y="450" width="50" height="60" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="790" y="450" width="50" height="60" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="650" y="530" width="50" height="60" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="720" y="530" width="50" height="60" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="790" y="530" width="50" height="60" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <!-- Entrance columns -->
+  <rect x="735" y="610" width="15" height="70" fill="#2F6BFF" opacity="0.2"/>
+  <rect x="770" y="610" width="15" height="70" fill="#2F6BFF" opacity="0.2"/>
+  <!-- Building 4 -->
+  <rect x="1020" y="380" width="160" height="300" rx="4" fill="url(#buildGrad)"/>
+  <rect x="1040" y="400" width="35" height="45" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="1095" y="400" width="35" height="45" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="1040" y="465" width="35" height="45" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="1095" y="465" width="35" height="45" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="1040" y="530" width="35" height="45" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <rect x="1095" y="530" width="35" height="45" rx="2" fill="#2F6BFF" opacity="0.15"/>
+  <!-- Trees -->
+  <circle cx="350" cy="620" r="35" fill="#19A97B" opacity="0.2"/>
+  <rect x="346" y="640" width="8" height="40" fill="#19A97B" opacity="0.15"/>
+  <circle cx="580" cy="630" r="30" fill="#19A97B" opacity="0.2"/>
+  <rect x="576" y="645" width="8" height="35" fill="#19A97B" opacity="0.15"/>
+  <circle cx="960" cy="625" r="32" fill="#19A97B" opacity="0.2"/>
+  <rect x="956" y="642" width="8" height="38" fill="#19A97B" opacity="0.15"/>
+  <circle cx="1230" cy="635" r="28" fill="#19A97B" opacity="0.2"/>
+  <rect x="1226" y="648" width="8" height="32" fill="#19A97B" opacity="0.15"/>
+  <!-- Magnifying glass icon -->
+  <g transform="translate(720, 150)" opacity="0.12">
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#2F6BFF" stroke-width="8"/>
+    <line x1="35" y1="35" x2="65" y2="65" stroke="#2F6BFF" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- Location pins -->
+  <g transform="translate(250, 310)" opacity="0.2">
+    <path d="M0-20C-11-20-20-11-20 0C-20 15 0 30 0 30S20 15 20 0C20-11 11-20 0-20Z" fill="#EF4444"/>
+    <circle cx="0" cy="-2" r="6" fill="white"/>
+  </g>
+  <g transform="translate(850, 390)" opacity="0.2">
+    <path d="M0-20C-11-20-20-11-20 0C-20 15 0 30 0 30S20 15 20 0C20-11 11-20 0-20Z" fill="#16A34A"/>
+    <circle cx="0" cy="-2" r="6" fill="white"/>
+  </g>
+  <!-- Path/road -->
+  <path d="M0 700 Q360 660 720 680 Q1080 700 1440 670" fill="none" stroke="#D1D5DB" stroke-width="3" opacity="0.3"/>
+</svg>

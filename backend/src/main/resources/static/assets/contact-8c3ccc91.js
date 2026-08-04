@@ -1,0 +1,1 @@
+import{C as t}from"./index-6150c2b2.js";function r(e){return t.post("/contacts",e)}function a(){return t.get("/contacts/my-contacts")}function s(){return t.get("/contacts/received")}function u(e,c,n){return t.put(`/contacts/${e}/review`,{status:c,rejectReason:n})}export{s as a,r as c,a as g,u as r};

@@ -1,0 +1,90 @@
+<template>
+  <div ref="chartRef" :style="{ width: width, height: height }"></div>
+</template>
+
+<script setup>
+import { ref, onMounted, onUnmounted, watch } from 'vue'
+import * as echarts from 'echarts'
+
+const props = defineProps({
+  data: {
+    type: Object,
+    required: true
+  },
+  width: {
+    type: String,
+    default: '100%'
+  },
+  height: {
+    type: String,
+    default: '400px'
+  }
+})
+
+const chartRef = ref(null)
+let chart = null
+
+function initChart() {
+  if (!chartRef.value) return
+  
+  if (chart) {
+    chart.dispose()
+  }
+  
+  chart = echarts.init(chartRef.value)
+  updateChart()
+}
+
+function updateChart() {
+  if (!chart) return
+  
+  const option = {
+    tooltip: {
+      trigger: 'axis'
+    },
+    legend: {
+      data: props.data.series?.map(s => s.name) || []
+    },
+    grid: {
+      left: '3%',
+      right: '4%',
+      bottom: '3%',
+      containLabel: true
+    },
+    xAxis: {
+      type: 'category',
+      boundaryGap: false,
+      data: props.data.xAxis || []
+    },
+    yAxis: {
+      type: 'value'
+    },
+    series: (props.data.series || []).map(s => ({
+      name: s.name,
+      type: 'line',
+      smooth: true,
+      data: s.data,
+      itemStyle: s.color ? { color: s.color } : undefined,
+      areaStyle: s.area ? { opacity: 0.3 } : undefined
+    }))
+  }
+  
+  chart.setOption(option)
+}
+
+function handleResize() {
+  chart?.resize()
+}
+
+watch(() => props.data, updateChart, { deep: true })
+
+onMounted(() => {
+  initChart()
+  window.addEventListener('resize', handleResize)
+})
+
+onUnmounted(() => {
+  window.removeEventListener('resize', handleResize)
+  chart?.dispose()
+})
+</script>
